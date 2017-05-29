@@ -10,3 +10,4 @@
 ----------------
 - https://github.com/buunguyen/octotree
 - https://github.com/likeastore/browser-extension
+- https://github.com/FerencKun/extensionbase
